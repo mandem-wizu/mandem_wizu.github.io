@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Joseph Dominick | Personal Profile</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f4f6f9;
+        color: #333;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        background: linear-gradient(to right, #0a2647, #144272);
+        color: white;
+        padding: 80px 20px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+        margin-bottom: 10px;
+    }
+
+    .hero p {
+        font-size: 18px;
+        opacity: 0.9;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 25px;
+        padding: 12px 25px;
+        background: white;
+        color: #0a2647;
+        text-decoration: none;
+        border-radius: 30px;
+        font-weight: bold;
+    }
+
+    /* NAVIGATION */
+    nav {
+        background-color: #0a2647;
+        text-align: center;
+        padding: 12px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    /* SECTIONS */
+    .section {
+        width: 85%;
+        max-width: 1000px;
+        margin: 40px auto;
+        background: white;
+        padding: 35px;
+        border-radius: 10px;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        color: #0a2647;
+        margin-bottom: 15px;
+    }
+
+    /* SKILLS */
+    .skill {
+        margin-bottom: 15px;
+    }
+
+    .bar {
+        background: #ddd;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+    .bar-fill {
+        height: 14px;
+        background: #144272;
+    }
+
+    /* PROJECTS */
+    .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .project-card {
+        background: #f4f6f9;
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    /* FOOTER */
+    footer {
+        background: #0a2647;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 50px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Joseph Dominick</h1>
+    <p>Accounting • Business • Technology</p>
+    <a href="#contact" class="btn">Contact Me</a>
+</div>
+
+<!-- NAV -->
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- ABOUT -->
+<div class="section" id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a motivated and detail-oriented individual from Tanzania with strong
+        interests in accounting, bookkeeping, business analysis, and programming.
+        My goal is to combine financial knowledge with technology to solve real-world
+        problems and create efficient solutions.
+    </p>
+</div>
+
+<!-- SKILLS -->
+<div class="section" id="skills">
+    <h2>Skills</h2>
+
+    <div class="skill">
+        Accounting & Bookkeeping
+        <div class="bar"><div class="bar-fill" style="width:80%"></div></div>
+    </div>
+
+    <div class="skill">
+        HTML & CSS
+        <div class="bar"><div class="bar-fill" style="width:70%"></div></div>
+    </div>
+
+    <div class="skill">
+        Python Programming
+        <div class="bar"><div class="bar-fill" style="width:65%"></div></div>
+    </div>
+
+    <div class="skill">
+        Business & Finance
+        <div class="bar"><div class="bar-fill" style="width:75%"></div></div>
+    </div>
+</div>
+
+<!-- PROJECTS -->
+<div class="section" id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+        <div class="project-card">
+            <h3>Personal Profile Website</h3>
+            <p>Multi-section responsive website built using HTML and CSS.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Simple JavaScript Games</h3>
+            <p>Interactive browser games created using JavaScript logic.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Accounting Practice Projects</h3>
+            <p>Basic bookkeeping and financial analysis exercises.</p>
+        </div>
+    </div>
+</div>
+
+<!-- CONTACT -->
+<div class="section" id="contact">
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> josephmkwizu25@email.com</p>
+    <p><strong>Phone:</strong> +255 756 737 381</p>
+    <p><strong>Location:</strong> Tanzania</p>
+</div>
+
+<footer>
+    © 2025 Joseph Dominick | Professional Personal Profile
+</footer>
+
+</body>
+</html>
